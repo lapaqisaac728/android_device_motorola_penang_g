@@ -167,8 +167,17 @@ TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # Modules
-TW_LOAD_VENDOR_MODULES := "mmi_info.ko mmi_annotate.ko sensors_class.ko mmi_sys_temp.ko utags.ko focaltech_0flash_v2_mmi.ko nova_0flash_mmi.ko exfas.ko"
+TW_LOAD_VENDOR_MODULES := "mmi_info.ko mmi_annotate.ko sensors_class.ko mmi_sys_temp.ko utags.ko focaltech_0flash_v2_mmi.ko nova_0flash_mmi.ko exfat.ko"
 
 
 # Version
 TW_DEVICE_VERSION := lapa728
+BOARD_EROFS_COMPRESSOR := lz4
+OF_USE_MAGISKBOOT := 1
+OF_USE_MAGISKBOOT_FOR_ALL_PATCHES := 1
+OF_NO_TREBLE_COMPATIBILITY_CHECK := 1
+FOX_USE_BASH_SHELL := 1
+FOX_ASH_IS_BASH := 1
+FOX_USE_TAR_BINARY := 1
+FOX_USE_SED_BINARY := 1
+FOX_USE_XZ_UTILS := 1
