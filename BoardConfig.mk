@@ -167,7 +167,8 @@ TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # Modules
-TW_LOAD_VENDOR_MODULES := $(shell echo \"$(shell ls $(DEVICE_PATH)/prebuilt/modules)\")
+TW_LOAD_VENDOR_MODULES := "mmi_info.ko mmi_annotate.ko sensors_class.ko mmi_sys_temp.ko utags.ko focaltech_0flash_v2_mmi.ko nova_0flash_mmi.ko exfas.ko"
+
 
 # Version
-TW_DEVICE_VERSION := SavedByLight
+TW_DEVICE_VERSION := lapa728
