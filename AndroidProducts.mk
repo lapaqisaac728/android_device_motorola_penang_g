@@ -6,7 +6,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_penang_g.mk
+    $(LOCAL_DIR)/twrp_penang_g.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_penang_g-eng
+    twrp_penang_g-eng
