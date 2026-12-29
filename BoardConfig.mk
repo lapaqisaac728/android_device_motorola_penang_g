@@ -10,7 +10,7 @@ DEVICE_PATH := device/motorola/penang_g
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
-BOARD_USES_RECOVERY_AS_BOOT := true
+BOARD_USES_RECOVERY_AS_BOOT := false
 TARGET_NO_RECOVERY := true
 
 # Architecture
