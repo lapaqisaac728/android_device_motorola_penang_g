@@ -16,7 +16,7 @@ $(call inherit-product, vendor/recovery/config/common.mk)
 $(call inherit-product, device/motorola/penang_g/device.mk)
 
 PRODUCT_DEVICE := penang_g
-PRODUCT_NAME := twrp_penang_g
+PRODUCT_NAME := omni_penang_g
 PRODUCT_BRAND := motorola
 PRODUCT_MODEL := Holi for arm64
 PRODUCT_MANUFACTURER := motorola
